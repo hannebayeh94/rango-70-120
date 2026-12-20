@@ -30,7 +30,7 @@ export function Sources({ onNav }: SourcesProps) {
               <h3>Qué entró al estudio</h3>
               <ul className="check-list">
                 <li>Carros nuevos 0 km comercializados oficialmente en Colombia a diciembre de 2026.</li>
-                <li>Modelos con al menos una versión entre $70 y $120 millones. Para cada uno elegimos una versión de referencia (la que mejor equilibra precio y equipamiento dentro del techo) y documentamos todas las demás versiones de la gama con su precio y sus diferencias.</li>
+                <li>Modelos con al menos una versión entre $49,99 y $120 millones. Para cada uno elegimos una versión de referencia (la que mejor equilibra precio y equipamiento dentro del techo) y documentamos todas las demás versiones de la gama con su precio y sus diferencias.</li>
                 <li>{RANKED_CARS.length} finalistas y {RANKED_CARS.reduce((sum, c) => sum + versionsFor(c).length, 0)} versiones analizadas: priorizamos seguridad, eficiencia, valor, confiabilidad, tecnología y practicidad, buscando diversidad de carrocerías y motorizaciones.</li>
                 <li>Precios de lista o promocionales publicados por la marca, su red o catálogos especializados, consultados entre octubre y diciembre de 2026.</li>
               </ul>
@@ -114,7 +114,7 @@ export function Sources({ onNav }: SourcesProps) {
             <div className="footer-brand">
               <BrandMark />
               <p>
-                Investigación independiente para comprar carro nuevo en Colombia entre $70 y $120 millones. Sin pauta de
+                Investigación independiente para comprar carro nuevo en Colombia entre $70 y $120 millones, con urbanos desde $49,99 M. Sin pauta de
                 concesionarios, sin enlaces de afiliado y sin comisiones por venta.
               </p>
             </div>

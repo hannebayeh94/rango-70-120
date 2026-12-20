@@ -766,9 +766,9 @@ input[type='range']:hover::-webkit-slider-thumb {
 }
 .road-chart {
   display: grid;
-  grid-template-columns: repeat(7, minmax(78px, 1fr));
-  gap: 6px;
-  min-width: 606px;
+  grid-template-columns: repeat(9, minmax(60px, 1fr));
+  gap: 4px;
+  min-width: 572px;
   padding: 12px 0 4px;
 }
 .road-col {
@@ -791,7 +791,7 @@ input[type='range']:hover::-webkit-slider-thumb {
   justify-content: flex-end;
   gap: 5px;
   border-left: 1px dashed rgba(14, 27, 34, 0.16);
-  padding-left: 6px;
+  padding-left: 4px;
   flex: 1;
 }
 .road-col:first-child .road-col-stack {
@@ -802,11 +802,11 @@ input[type='range']:hover::-webkit-slider-thumb {
   height: 34px;
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 3px;
   border: 1px solid rgba(14, 27, 34, 0.11);
   background: var(--white);
   border-radius: 8px;
-  padding: 0 5px 0 7px;
+  padding: 0 4px 0 5px;
   box-shadow: inset 3px 0 0 var(--chip-color);
   text-align: left;
   white-space: nowrap;
@@ -827,7 +827,7 @@ input[type='range']:hover::-webkit-slider-thumb {
 }
 .road-chip-name {
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
   color: var(--ink);
   overflow: hidden;
@@ -851,7 +851,7 @@ input[type='range']:hover::-webkit-slider-thumb {
   padding-top: 8px;
   border-top: 2px solid var(--ink);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 9px;
   font-weight: 600;
   color: var(--ink);
   text-align: center;

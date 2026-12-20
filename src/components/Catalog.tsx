@@ -293,7 +293,7 @@ export function Catalog({ compareIds, savedIds, savedOnly, setSavedOnly, onOpen,
             <h2>Los {RANKED_CARS.length} finalistas, sin orden de vitrina</h2>
           </div>
           <p>
-            Todos son 0 km, se venden oficialmente en Colombia y tienen al menos una versión entre $70 y $120 millones.
+            Todos son 0 km, se venden oficialmente en Colombia y tienen al menos una versión entre $49,99 y $120 millones.
             El orden inicial es el Índice Ruta y cada tarjeta muestra la versión de referencia. Toca “N versiones” para ver
             toda la gama, qué agrega cada salto y si vale la pena subir la apuesta.
           </p>
@@ -376,14 +376,14 @@ export function Catalog({ compareIds, savedIds, savedOnly, setSavedOnly, onOpen,
             <div className="range-wrap">
               <input
                 type="range"
-                min={70}
+                min={45}
                 max={120}
                 step={1}
                 value={budget}
                 onChange={(e) => setBudget(Number(e.target.value))}
                 aria-label="Presupuesto máximo en millones de pesos"
               />
-              <div className="range-ends"><span>$70 M</span><span>$120 M</span></div>
+              <div className="range-ends"><span>$45 M</span><span>$120 M</span></div>
             </div>
           </div>
           <div className="filter-group filter-usecase">

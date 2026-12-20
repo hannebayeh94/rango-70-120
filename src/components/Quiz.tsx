@@ -157,26 +157,26 @@ export function Quiz({ compareIds, onOpen, onCompare }: QuizProps) {
                     <div className="quiz-budget-value">
                       <small>Presupuesto máximo</small>
                       <strong>${budget} M</strong>
-                      <span>{budget >= 120 ? 'Techo del estudio: $120 M' : budget <= 80 ? 'Tramo de entrada: $70–80 M' : budget <= 95 ? 'Tramo medio: $80–95 M' : budget <= 110 ? 'Tramo alto: $95–110 M' : 'Cerca del techo: $110–120 M'}</span>
+                      <span>{budget >= 120 ? 'Techo del estudio: $120 M' : budget <= 60 ? 'Urbanos y primer carro: desde $49,99 M' : budget <= 70 ? 'Tramo de entrada: $60–70 M' : budget <= 85 ? 'Tramo medio: $70–85 M' : budget <= 100 ? 'Tramo alto: $85–100 M' : 'Cerca del techo: $100–120 M'}</span>
                     </div>
                     <div className="range-wrap light">
                       <input
                         type="range"
-                        min={75}
+                        min={45}
                         max={120}
                         step={1}
                         value={budget}
                         onChange={(e) => setBudget(Number(e.target.value))}
                         aria-label="Presupuesto máximo en millones de pesos"
                       />
-                      <div className="range-ends"><span>$75 M</span><span>$120 M</span></div>
+                      <div className="range-ends"><span>$45 M</span><span>$120 M</span></div>
                     </div>
                     <div className="quiz-quick-budgets">
-                      {[85, 95, 105, 115, 120].map((b) => (
+                      {[55, 70, 85, 100, 120].map((b) => (
                         <button key={b} className={budget === b ? 'active' : ''} onClick={() => setBudget(b)}>${b} M</button>
                       ))}
                     </div>
-                    <p className="quiz-hint">Puedes ajustar este valor después. Si tu presupuesto es menor a $75 M, empieza por el Kia K3 Desire MT ($72,99 M) en la ficha del catálogo.</p>
+                    <p className="quiz-hint">Puedes ajustar este valor después. Si tu presupuesto es menor a $50 M, el Kwid Evolution arranca en $49,99 M; también puedes filtrar el catálogo por precio.</p>
                     <button className="btn btn-signal btn-lg" onClick={() => setStep(1)}>
                       Continuar <ArrowRight size={18} />
                     </button>

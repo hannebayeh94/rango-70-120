@@ -126,7 +126,16 @@ export function Header({ activeSection, savedCount, compareCount, onNav, onOpenS
   );
 }
 
+const ROAD_SHORT_NAMES: Record<string, string> = {
+  'Mazda 2 Sedán': 'Mazda 2',
+  'K3 Sedán': 'K3',
+  'Onix Sedán': 'Onix',
+  'Tiggo 7 Pro': 'Tiggo 7',
+};
+
 const BUCKETS = [
+  { label: '$45–60 M', min: 45, max: 60 },
+  { label: '$60–70 M', min: 60, max: 70 },
   { label: '$70–80 M', min: 70, max: 80 },
   { label: '$80–90 M', min: 80, max: 90 },
   { label: '$90–100 M', min: 90, max: 100 },
@@ -155,7 +164,7 @@ export function PriceRoad({ onOpen, onCompare, compareIds, onGoCatalog }: PriceR
           <span className="mini-label">
             <Route size={14} /> Mapa de precios
           </span>
-          <h2>{RANKED_CARS.length} finalistas, un solo tramo</h2>
+          <h2>{RANKED_CARS.length} finalistas, de $49,99 a $120 M</h2>
         </div>
         <span className="road-count">
           <CarFront size={15} /> {RANKED_CARS.length} carros
@@ -184,7 +193,7 @@ export function PriceRoad({ onOpen, onCompare, compareIds, onGoCatalog }: PriceR
                       title={`${car.brand} ${car.model} ${car.version} · ${copCompact(car.price)}`}
                     >
                       <span className="road-chip-rank">{String(car.rank).padStart(2, '0')}</span>
-                      <span className="road-chip-name">{car.model === 'Mazda 2 Sedán' ? 'Mazda 2' : car.model === 'K3 Sedán' ? 'K3 Sedán' : car.model}</span>
+                      <span className="road-chip-name">{ROAD_SHORT_NAMES[car.model] ?? car.model}</span>
                       <span className="road-chip-price">{copCompact(car.price, 1)}</span>
                     </button>
                   ))}
@@ -280,8 +289,8 @@ export function Hero({ onOpen, onCompare, compareIds, onNav }: HeroProps) {
             <span>Tu próximo carro</span> empieza aquí.
           </h1>
           <p className="hero-lead">
-            {RANKED_CARS.length} finalistas, {totalVersions} versiones comparadas y las cuentas completas: cuota, SOAT,
-            seguro, impuesto, mantenimiento y energía. Sin vitrina, sin comisión y sin letra menuda.
+            {RANKED_CARS.length} finalistas —con urbanos desde $49,99 M—, {totalVersions} versiones comparadas y las cuentas
+            completas: cuota, SOAT, seguro, impuesto, mantenimiento y energía. Sin vitrina, sin comisión y sin letra menuda.
           </p>
           <div className="hero-ctas">
             <button className="btn btn-signal btn-lg" onClick={() => onNav('catalogo')}>
@@ -330,17 +339,17 @@ const QUICK_PICKS = [
     tone: 'ink',
   },
   {
-    id: 'kia-k3',
-    eyebrow: 'Mejor sedán por menos de $90 M',
-    title: 'Kia K3 Zenith AT',
-    text: 'Índice 85,0/100. 5★ Latin NCAP, caja automática de 6 marchas, pantalla de 10,25", baúl de 544 L y garantía de 7 años. El GT Line suma ADAS por $7 M más.',
+    id: 'toyota-yaris',
+    eyebrow: 'Mejor por menos de $90 M',
+    title: 'Toyota Yaris HEV XL',
+    text: 'Índice 88,0/100. Híbrido de 23,5 km/L, 7 airbags, Toyota Safety Sense 3.0 y garantía de 5 años por $89,9 M. Su baúl de 270 L es el precio a pagar.',
     tone: 'blue',
   },
   {
-    id: 'toyota-corolla',
-    eyebrow: 'Mejor híbrido familiar',
-    title: 'Toyota Corolla XLI HEV',
-    text: 'Índice 88,2/100: 22 km/L, 7 airbags y la reventa de Toyota. Ojo con la letra chica: la XLI no trae Toyota Safety Sense; eso llega solo en la SEG, fuera de presupuesto.',
+    id: 'suzuki-swift',
+    eyebrow: 'Mejor por menos de $70 M',
+    title: 'Suzuki Swift GL MT',
+    text: 'Índice 87,4/100. Híbrido ligero de 80 hp y 22,5 km/L, 6 airbags y ADAS completo desde la versión GL. La GLX AT suma punto ciego y pantalla de 9" por $13 M más.',
     tone: 'signal',
   },
 ];

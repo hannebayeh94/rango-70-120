@@ -101,7 +101,7 @@ export const FINANCE_OFFERS: FinanceOffer[] = [
     tone: 'amber',
     title: 'No es 0% por 5 años: es 0% en las cuotas 1 a 12 y luego tasa desde 20,98% E.A.',
     summary:
-      'La publicidad de Chevrolet y varias notas de prensa presentan el Onix y la Tracker con “0% por 5 años”. La ficha oficial del Plan Dual de GM Financial dice otra cosa: el crédito se pacta desde el desembolso a una tasa fija desde 1,60% N.M.V. (20,98% E.A.) por todo el plazo; las cuotas 1 a 12 se liquidan al 0%, y desde la cuota 13 pagas la tasa de tu perfil. Aplica al Onix Sedán —el Chevrolet de $70 y pocos millones—, al Onix HB y a la Tracker, que ahora hacen parte del catálogo de 20 finalistas.',
+      'La publicidad de Chevrolet y varias notas de prensa presentan el Onix y la Tracker con “0% por 5 años”. La ficha oficial del Plan Dual de GM Financial dice otra cosa: el crédito se pacta desde el desembolso a una tasa fija desde 1,60% N.M.V. (20,98% E.A.) por todo el plazo; las cuotas 1 a 12 se liquidan al 0%, y desde la cuota 13 pagas la tasa de tu perfil. Aplica al Onix Sedán —el Chevrolet de $70 y pocos millones—, al Onix HB y a la Tracker, que ahora hacen parte del catálogo de 26 finalistas.',
     stats: [
       { label: 'Onix Sedán 2027 LT MT', value: '$73.870.000' },
       { label: 'Cuota inicial (50%)', value: '$36.935.000' },
@@ -243,7 +243,7 @@ export const OFFER_CAVEATS: { title: string; text: string }[] = [
   },
   {
     title: 'BYD: 0% solo en algunos concesionarios',
-    text: 'Portafolio reportó 0% a 36 meses con 50% de inicial para el Yuan Plus en concesionarios puntuales (Marautos, Moevo), no como política nacional de la marca. Además, el Yuan Plus está por encima de $120 millones y fuera de nuestros 20 finalistas.',
+    text: 'Portafolio reportó 0% a 36 meses con 50% de inicial para el Yuan Plus en concesionarios puntuales (Marautos, Moevo), no como política nacional de la marca. Además, el Yuan Plus está por encima de $120 millones y fuera de nuestros 26 finalistas.',
   },
   {
     title: 'Cuidado con las notas de prensa generalistas',
